@@ -66,8 +66,7 @@ Then we also have the "hash" variant which basically it is no camera collision! 
 4. Bonesystem is really just a way to mark the object, it holds no data at all.
 5. Bone also is there to mark the object as a bone but also helps by keeping track of the hierarchy and displaying the bone relationship
 
-###
-We also have Helpers!
+### We also have Helpers!
 This are also components but dont actually do anything when exporting, they just help you keep things clearly defined!<br>
 We have, in alphabetical order:
 - BlastData
