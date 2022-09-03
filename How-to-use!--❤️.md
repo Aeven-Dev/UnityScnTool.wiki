@@ -111,7 +111,7 @@ Lastly we have WarpGateData, it also hold information about the warpgate and a l
 #### Lasers and Pitfalls!
 
 <details><summary>Expand! C:</summary>
-No, this isnt a tabletop party game that you can play with friends and family of all ages, as much as i'd like it to! You may or may not be wondering how to make lasers that kill one team and let the other team through, while reseting the Fumbi or how to ~~forcefully~~ gently ~~kill~~ unstuck players that fall out of the map! Well I've got the solution for you! Introducing "Limited Areas"! The ultimate solution for those pesky players entering where they shouldnt!<br>
+No, this isnt a tabletop party game that you can play with friends and family of all ages, as much as i'd like it to! You may or may not be wondering how to make lasers that kill one team and let the other team through, while reseting the Fumbi or how to forcefully, I mean, gently kill, no, unstuck! players that fall out of the map! Well I've got the solution for you! Introducing "Limited Areas"! The ultimate solution for those pesky players entering where they shouldnt!<br>
 Do you want to protect your spawn from those mean and bad spawn campers? Limited Areas!<br>
 Are your players tired of waiting 7 seconds for the Fumbi to respawn on their own? Limited Areas!<br>
 Is your player stuck on the bottom of your map and you need to rescue them? Wahm! Limited Areas!<br>
