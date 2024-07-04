@@ -4,11 +4,11 @@ Firs and foremost, you're gonna need unity! The version this was developed was 2
 So you'll need to make an unity project of course, i recomend using the standart rendering pipeline since it's not like anything from the shaders would translate to S4. On the other hand if you want to get things out of s4 for yourself then do as you wish!
 
 Now that you have your project it's time to add this baby! Download the zip and extract it in a folder called "ScnToolByAeven" in the folder "Assets" So it should look like this:<br>
--Assets<br>
-&nbem;-ScnToolByAeven<br>
-&nbem;&nbem;-BlubsScnTool<br>
-&nbem;&nbem;-Editor<br>
-&nbem;&nbem;-SCript<br>
+> -Assets<br>
+> > -ScnToolByAeven<br>
+> > > -BlubsScnTool<br>
+> > > -Editor<br>
+> > > -SCript<br>
         
 The reason for this is that i do some stuff that needs to know that that's the folder structure im working with. I'll change it to something better in the future but for now it is what it is.
 
