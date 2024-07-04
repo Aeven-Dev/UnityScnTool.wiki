@@ -13,14 +13,14 @@ Now that you have your project it's time to add this baby! Download the zip and 
 The reason for this is that i do some stuff that needs to know that that's the folder structure im working with. I'll change it to something better in the future but for now it is what it is.
 
  If you dont know how to install ProBuilder then inside your Unity project:<br>
-&nbem;- Window > Asset Store > Open Package Manager.<br>
-&nbem;- "Packages: In Project" change to "Package: Unity Registry".<br>
-&nbem;- In the search field type: ProBuilder.<br>
-&nbem;- Install.<br>
+> - Window > Asset Store > Open Package Manager.<br>
+> - "Packages: In Project" change to "Package: Unity Registry".<br>
+> - In the search field type: ProBuilder.<br>
+> - Install.<br>
 
 Now if everything was installed correctly you should see some options inside the Window menu:<br>
-&nbem;S4 SCn Window <3<br>
-&nbem;Animation Window! :D<br>
-&nbem;Load Aaaaall maps!!<br>
-&nbem;S4Scn<br>
-&nbem;&nbem;CharacterLoader<br>
+> S4 SCn Window <3<br>
+> Animation Window! :D<br>
+> Load Aaaaall maps!!<br>
+> S4Scn<br>
+> > CharacterLoader<br>
