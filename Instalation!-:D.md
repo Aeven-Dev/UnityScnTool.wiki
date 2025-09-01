@@ -1,5 +1,5 @@
 ## :D Take your first steps in s4 modding!<br>
-Firs and foremost, you're gonna need unity! The version this was developed was 2021.2.7f1, so use that one or later ones to avoid missing some unity functionality that I use like UIElements. You can also use probuilder in the project, suport for it is modular
+Firs and foremost, you're gonna need unity! The version this was developed was 2022.3.62f1, so use that one or later ones to avoid missing some unity functionality that I use like UIElements. You can also use probuilder in the project, suport for it is modular
 
 So you'll need to make an unity project of course, i recommend using the standard rendering pipeline since it's not like anything from the shaders would translate to S4. On the other hand if you want to get things out of s4 for yourself then do as you wish!
 
